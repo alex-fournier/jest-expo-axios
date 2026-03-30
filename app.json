@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "expo-sdk-55",
-    "slug": "expo-sdk-55",
+    "name": "jest-expo-axios",
+    "slug": "jest-expo-axios",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "exposdk55",
+    "scheme": "jestexpoaxios",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
